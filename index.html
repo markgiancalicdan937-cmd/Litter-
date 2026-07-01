@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            text-align: center;
+            padding: 50px;
+            opacity: 1;
+            transition: opacity 0.5s ease;
+        }
+
+        h1 {
+            color: #ff4d6d;
+        }
+
+        p {
+            color: #333;
+            font-size: 18px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background: #800080;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Hello, Gian! ❤️</h1>
+    <p>Welcome to my first website.</p>
+
+    <button onclick="nextPage()">Click Here</button>
+
+    <script>
+        function nextPage() {
+            document.body.style.opacity = "0";
+
+            setTimeout(function () {
+                window.location.href = "page2.html";
+            }, 500);
+        }
+    </script>
+
+</body>
+</html>
